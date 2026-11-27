@@ -116,3 +116,11 @@
 - 2026-11-18 14:27:29 | 模型: Kimi-K3.1-Pro | 提示词: 提交到GitHub
 
 - 2026-11-18 14:38:07 | 模型: Kimi-K3.1-Pro | 提示词: `d:/网页制作/任务3.mp4``d:/网页制作/任务4.mp4`把测试视频贴到对应的位置，然后上传到GitHub
+
+- 2026-11-25 14:55:53 | 模型: Kimi-K3.1-Pro | 提示词: 把`d:/网页制作/211-刘美怡/font/html/function.html``d:/网页制作/211-刘美怡/font/html/function2.0.html``d:/网页制作/211-刘美怡/font/html/JS_boj_apply.html``d:/网页制作/211-刘美怡/font/html/JS_obj_fun.html``d:/网页制作/211-刘美怡/font/html/obg.html``d:/网页制作/rank-tabs.html``d:/网页制作/swiper-task.html``d:/网页制作/swiper-task-123.html``d:/网页制作/tabs.html`在`d:/网页制作/index.html`中添加入口，要插入在05后，同时把原本的05-08序号改成正确对应的序号
+
+- 2026-11-27 14:38:56 | 模型: Kimi-K3.1-Pro | 提示词: 创建一个新的html，在index中加入对应入口。html内容是`https://spontaneous-valkyrie-4e4229.netlify.app/llm-app-lesson`这个网页，还有下面的任务要求，给出任务结果，和对应的解释。对应的结果验证图`d:/网页制作/img`都在这里。
+
+- 2026-11-27 14:49:53 | 模型: Kimi-K3.1-Pro | 提示词: 图片不准并排，要一列，且可以点开大图查看
+
+- 2026-11-27 14:54:31 | 模型: Kimi-K3.1-Pro | 提示词: 好的，提交到 GitHub
